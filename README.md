@@ -1,12 +1,12 @@
 # Syed Zain Ul Abideen Bukhari
 
-Data engineer in India with over 4 years of experience in data migration, Python data pipelines, master data management and SQL query optimization.
+Data engineer in India working on data migration, Python data pipelines, master data management and SQL query optimization.
 
 Looking for a data engineering role in Riyadh or Jeddah.
 
 ## Experience
 
-**Data Engineer, Audenberg Technologies LLP**, May 2022 to present
+**Data Engineer, Audenberg Technologies LLP**
 
 ## Education
 
