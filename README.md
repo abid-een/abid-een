@@ -20,7 +20,7 @@ My work so far covers healthcare, logistics, manufacturing and fintech.
       <a href="https://abideen.site/projects/one-patient-one-record/"><img src="images/one-patient-one-record.jpg" alt="Gold record cards rising above stacks of gray duplicates"></a>
       <h3><a href="https://abideen.site/projects/one-patient-one-record/">One patient, one record</a></h3>
       <p>Turning repeated entries into one record that people can rely on.</p>
-      <p><sub>Master data. Done at work, so the code is private.</sub></p>
+      <p><sub>SQL, MySQL. Done at work, so the code is private.</sub></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://abideen.site/projects/payments-lakehouse/"><img src="images/payments-lakehouse.jpg" alt="Three stacks of gold coins"></a>
