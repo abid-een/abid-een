@@ -23,13 +23,19 @@ My work so far covers healthcare, logistics, manufacturing, fintech and legal.
       <p><sub>SQL, MySQL. Done at work, so the code is private.</sub></p>
     </td>
     <td width="33%" valign="top">
+      <a href="https://abideen.site/projects/one-case-one-shape/"><img src="images/one-case-one-shape.jpg" alt="Golden scales behind a table of metal plates"></a>
+      <h3><a href="https://abideen.site/projects/one-case-one-shape/">One case, one shape</a></h3>
+      <p>Legal records with three date formats and HTML inside JSON, cleaned into one table, with a <a href="https://github.com/abid-een/abideen.site/blob/main/examples/one_case_one_shape.py">small version you can run</a>.</p>
+      <p><sub>Python, SQL. Done at work, so the code is private.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
       <a href="https://abideen.site/projects/trucks-on-the-road/"><img src="images/trucks-on-the-road.jpg" alt="A truck behind three rows of crates"></a>
       <h3><a href="https://abideen.site/projects/trucks-on-the-road/">Trucks on the road</a></h3>
       <p>Trips, freight, fuel and drivers in one system, with a <a href="https://github.com/abid-een/abideen.site/blob/main/examples/trucks_on_the_road.py">small pipeline you can run</a>.</p>
       <p><sub>Frappe, ERPNext, HRMS, Flutter. The real code is private.</sub></p>
     </td>
-  </tr>
-  <tr>
     <td width="33%" valign="top">
       <a href="https://abideen.site/projects/one-clinic-platform/"><img src="images/one-clinic-platform.jpg" alt="Rings of tiles around one gold tile"></a>
       <h3><a href="https://abideen.site/projects/one-clinic-platform/">The whole clinic, connected</a></h3>
@@ -51,7 +57,7 @@ My work so far covers healthcare, logistics, manufacturing, fintech and legal.
 
 ## Background
 
-- Audenberg Technologies, Kalaburagi: Python pipelines, financial data migration, master data, MySQL query tuning and Frappe development
+- Audenberg Technologies, Kalaburagi: Python pipelines, financial data migration, customer, patient and legal master data, a transport system, MySQL query tuning and Frappe development
 - Master of Computer Applications, Sharnbasva University, 2024
 - Bachelor of Commerce, Gulbarga University, 2022
 - Postgraduate executive certificate in data science and AI, IIT Roorkee
