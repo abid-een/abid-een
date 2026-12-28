@@ -12,7 +12,7 @@ My work so far covers healthcare, logistics, manufacturing and fintech.
 | [One patient, one record](https://abideen.site/projects/one-patient-one-record/) | Turning repeated entries into one record that people can rely on | Done at work |
 | [Payments lakehouse](https://abideen.site/projects/payments-lakehouse/) | Following a bank payment through Kafka, PySpark, Delta Lake and Azure Databricks | Starts January 2027 |
 
-The work projects belong to clients, so their code isn't here. The payments project will be public once it runs.
+The code for the two work projects is private. The payments project will be public once it runs.
 
 ## Stack
 
