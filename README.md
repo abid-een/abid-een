@@ -2,7 +2,7 @@
 
 I move financial records between systems, keep patient and customer records correct, and make slow MySQL queries faster. For freelance clients I build Flutter apps on Django, and business systems on ERPNext.
 
-My work so far covers healthcare, logistics, manufacturing and fintech.
+My work so far covers healthcare, logistics, manufacturing, fintech and legal.
 
 [Website](https://abideen.site) · [LinkedIn](https://www.linkedin.com/in/abid-een) · [syedz4inbukhari@gmail.com](mailto:syedz4inbukhari@gmail.com)
 
@@ -21,6 +21,20 @@ My work so far covers healthcare, logistics, manufacturing and fintech.
       <h3><a href="https://abideen.site/projects/one-patient-one-record/">One patient, one record</a></h3>
       <p>Finding the entries that describe one person, with the <a href="https://github.com/abid-een/abideen.site/blob/main/examples/one_patient_one_record.py">matching rule in SQL</a>.</p>
       <p><sub>SQL, MySQL. Done at work, so the code is private.</sub></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://abideen.site/projects/trucks-on-the-road/"><img src="images/trucks-on-the-road.jpg" alt="A truck behind three rows of crates"></a>
+      <h3><a href="https://abideen.site/projects/trucks-on-the-road/">Trucks on the road</a></h3>
+      <p>Trips, freight, fuel and drivers in one system, with a <a href="https://github.com/abid-een/abideen.site/blob/main/examples/trucks_on_the_road.py">small pipeline you can run</a>.</p>
+      <p><sub>Frappe, ERPNext, HRMS, Flutter. The real code is private.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://abideen.site/projects/one-clinic-platform/"><img src="images/one-clinic-platform.jpg" alt="Rings of tiles around one gold tile"></a>
+      <h3><a href="https://abideen.site/projects/one-clinic-platform/">The whole clinic, connected</a></h3>
+      <p>A platform for clinics, pharmacies, diagnostic labs and their patients, on web, Android and iPhone.</p>
+      <p><sub>Django, Flutter, ERPNext. Freelance, in progress.</sub></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://abideen.site/projects/payments-lakehouse/"><img src="images/payments-lakehouse.jpg" alt="Three stacks of gold coins"></a>
