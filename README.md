@@ -1,26 +1,32 @@
-# Syed Zain Ul Abideen Bukhari
+[![Syed Zain Ul Abideen Bukhari, data engineer and freelance developer](header.png)](https://abideen.site)
 
-Data engineer in India working on data migration, Python data pipelines, master data management and SQL query optimization.
+I build data pipelines with Python and SQL. As a freelancer I also make Flutter apps with Django backends, and business systems on Frappe and ERPNext.
 
-Looking for a data engineering role in Riyadh or Jeddah.
-
-## Experience
-
-**Data Engineer, Audenberg Technologies LLP**
-
-## Education
-
-- Master of Computer Applications (MCA), 2024
-- Bachelor of Commerce (B.Com), 2022
-- Postgraduate Executive Certificate in Data Science and AI, IIT Roorkee
-
-## Tools
-
-Python, SQL, MySQL, Git, Docker
+My work so far covers healthcare, logistics, manufacturing and fintech.
 
 ## Projects
 
-- [Walmart sales forecasting](https://github.com/abid-een/Walmart-Sales-Prediction): 12-week forecasts for 45 stores with SARIMA
-- [Netflix recommendation engine](https://github.com/abid-een/Netflix-Recommendation-System): movie recommendations from past ratings with SVD
+| Project | What it's about | Status |
+| --- | --- | --- |
+| [Moving the books](https://abideen.site/projects/moving-the-books/) | Bringing a company's financial records into a new system | Done at work |
+| [One patient, one record](https://abideen.site/projects/one-patient-one-record/) | Turning repeated entries into one record that people can rely on | Done at work |
+| [Payments lakehouse](https://abideen.site/projects/payments-lakehouse/) | Following a bank payment through Kafka, PySpark, Delta Lake and Azure Databricks | Starts January 2027 |
 
-[LinkedIn](https://www.linkedin.com/in/abid-een) | [Website](https://abideen.site) | hello@abideen.site
+The work projects belong to clients, so their code isn't here. The payments project will be public once it runs.
+
+## Stack
+
+- **Data engineering:** Python, SQL, MySQL, pandas
+- **App development:** Flutter, Django
+- **Business systems:** Frappe, ERPNext
+- **Everyday tools:** Git, Docker
+- **Learning now:** PySpark, Delta Lake, Databricks, Airflow, Kafka
+
+## Background
+
+- Data engineering and software development, Audenberg Technologies, Kalaburagi
+- Master of Computer Applications, Sharnbasva University, 2024
+- Bachelor of Commerce, Gulbarga University, 2022
+- Postgraduate executive certificate in data science and AI, IIT Roorkee
+
+[Website](https://abideen.site) · [LinkedIn](https://www.linkedin.com/in/abid-een) · syedz4inbukhari@gmail.com
