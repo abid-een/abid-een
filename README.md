@@ -1,6 +1,6 @@
 [![Syed Zain Ul Abideen Bukhari, data engineer and freelance developer](images/header.png)](https://abideen.site)
 
-I build data pipelines with Python and SQL. As a freelancer I also make Flutter apps with Django backends, and business systems on Frappe and ERPNext.
+I move financial records between systems, keep patient and customer records correct, and make slow MySQL queries faster. For freelance clients I build Flutter apps on Django, and business systems on ERPNext.
 
 My work so far covers healthcare, logistics, manufacturing and fintech.
 
@@ -13,13 +13,13 @@ My work so far covers healthcare, logistics, manufacturing and fintech.
     <td width="33%" valign="top">
       <a href="https://abideen.site/projects/moving-the-books/"><img src="images/moving-the-books.jpg" alt="Metal blocks sorted into columns by color"></a>
       <h3><a href="https://abideen.site/projects/moving-the-books/">Moving the books</a></h3>
-      <p>Bringing a company's financial records into a new system.</p>
+      <p>Financial data out of accounting software and into Frappe, with a <a href="https://github.com/abid-een/abideen.site/blob/main/examples/moving_the_books.py">small version you can run</a>.</p>
       <p><sub>Python, SQL. Done at work, so the code is private.</sub></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://abideen.site/projects/one-patient-one-record/"><img src="images/one-patient-one-record.jpg" alt="Gold record cards rising above stacks of gray duplicates"></a>
       <h3><a href="https://abideen.site/projects/one-patient-one-record/">One patient, one record</a></h3>
-      <p>Turning repeated entries into one record that people can rely on.</p>
+      <p>Finding the entries that describe one person, with the <a href="https://github.com/abid-een/abideen.site/blob/main/examples/one_patient_one_record.py">matching rule in SQL</a>.</p>
       <p><sub>SQL, MySQL. Done at work, so the code is private.</sub></p>
     </td>
     <td width="33%" valign="top">
@@ -37,7 +37,7 @@ My work so far covers healthcare, logistics, manufacturing and fintech.
 
 ## Background
 
-- Data engineering and software development, Audenberg Technologies, Kalaburagi
+- Audenberg Technologies, Kalaburagi: Python pipelines, financial data migration, master data, MySQL query tuning and Frappe development
 - Master of Computer Applications, Sharnbasva University, 2024
 - Bachelor of Commerce, Gulbarga University, 2022
 - Postgraduate executive certificate in data science and AI, IIT Roorkee
